@@ -68,6 +68,12 @@ const config = {
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       image: 'img/social-card.png',
+      announcementBar: {
+        id: 'alpha-0-7-0',
+        content:
+          'IndexTables 0.7.0-alpha.1 is out for testing: a new core, Apache DataFusion, and experimental reading from Polars. <a href="https://preview.indextables.io/">See the new documentation</a>. This site describes 0.5.x, the current stable version.',
+        isCloseable: false,
+      },
       colorMode: {
         defaultMode: 'light',
         disableSwitch: false,
